@@ -74,15 +74,16 @@ complex_data = [
 #         new_names.append("Unknown")
 # print(new_names)
 
-for client in complex_data:
-    try:
-        client["client"] = client["client"].split()[1]
-    except IndexError:
-        client["client"] = "unknown"
-    try:
-       client["amount"] = int(client["amount"])
-    except ValueError:
-        client["amount"] = 0
-print(complex_data)
+# for client in complex_data:
+#     try:
+#         client["client"] = client["client"].split()[1]
+#     except IndexError:
+#         client["client"] = "unknown"
+#     try:
+#        client["amount"] = int(client["amount"])
+#     except ValueError:
+#         client["amount"] = 0
+#         print("Опрацювання коду завершено")
+# print(complex_data)
 
 

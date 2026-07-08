@@ -65,3 +65,12 @@ complex_data = [
 ]
 
 # Ваш код для завдань нижче:
+
+new_names = []
+for client in clients_names:
+    try:
+        new_names.append(client.split()[1])
+    except IndexError:
+        new_names.append("Unknown")
+print(new_names)
+

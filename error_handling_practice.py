@@ -66,11 +66,23 @@ complex_data = [
 
 # Ваш код для завдань нижче:
 
-new_names = []
-for client in clients_names:
+# new_names = []
+# for client in clients_names:
+#     try:
+#         new_names.append(client.split()[1])
+#     except IndexError:
+#         new_names.append("Unknown")
+# print(new_names)
+
+for client in complex_data:
     try:
-        new_names.append(client.split()[1])
+        client["client"] = client["client"].split()[1]
     except IndexError:
-        new_names.append("Unknown")
-print(new_names)
+        client["client"] = "unknown"
+    try:
+       client["amount"] = int(client["amount"])
+    except ValueError:
+        client["amount"] = 0
+print(complex_data)
+
 
